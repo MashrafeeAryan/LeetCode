@@ -32,7 +32,10 @@ class Solution:
         """ 
 
         minimum_weight = max(max(weights), math.ceil(sum(weights)/days))
-        while True:
+        left = max(weights)
+        right = sum(weights)
+        while left < right:
+            minimum_weight = (left+right)//2
             running_sum = 0
             days_taken = 1
             for i in range(len(weights)):
@@ -43,6 +46,8 @@ class Solution:
                     running_sum+=weights[i]
             
             if days_taken <= days:
-                return minimum_weight
+                right = minimum_weight
+            else:
+                left = minimum_weight +1
             
-            minimum_weight+=1
+        return left
