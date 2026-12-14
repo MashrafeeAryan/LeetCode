@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/MashrafeeAryan/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/MashrafeeAryan/LeetCode/tree/master/0605-can-place-flowers) |
 | [0665-non-decreasing-array](https://github.com/MashrafeeAryan/LeetCode/tree/master/0665-non-decreasing-array) |
+| [0875-koko-eating-bananas](https://github.com/MashrafeeAryan/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1004-max-consecutive-ones-iii](https://github.com/MashrafeeAryan/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/MashrafeeAryan/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/MashrafeeAryan/LeetCode/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/MashrafeeAryan/LeetCode/tree/master/0162-find-peak-element) |
 | [0528-random-pick-with-weight](https://github.com/MashrafeeAryan/LeetCode/tree/master/0528-random-pick-with-weight) |
+| [0875-koko-eating-bananas](https://github.com/MashrafeeAryan/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/MashrafeeAryan/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/MashrafeeAryan/LeetCode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/MashrafeeAryan/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
