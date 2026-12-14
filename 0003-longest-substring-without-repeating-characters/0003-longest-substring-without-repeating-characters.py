@@ -1,23 +1,23 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        """
-        U: find the longest subsrting without duplicate characters
-        M: set
-        P:
-        create a set and see if it is in there, 
-        both space and time complextiy are O(n)
-        can we optimize it further are without space
+        """"
+        Why not using a sliding wino with a seen set
+        we will start left, right at 0
+        1. keep a seen() set that sees which letters are in window
+        2. when we encoutner a duplciate we try t reduce the window size till duplciate eos waway and try again
 
         """
-        length = 0
+
+        seen = set()
+
         left = 0
-        freq = set()
+        maxLen = 0
         for right in range(len(s)):
-            while s[right] in freq:
-                freq.remove(s[left])
+            while s[right] in seen:
+                seen.remove(s[left])
                 left+=1
             
-            freq.add(s[right])
-            length = max(length, right - left + 1)
-
-        return length
+            seen.add(s[right])
+            maxLen = max(maxLen, right-left+1)
+        return maxLen
+            
