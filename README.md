@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/MashrafeeAryan/LeetCode/tree/master/0039-combination-sum) |
 | [0045-jump-game-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/MashrafeeAryan/LeetCode/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/MashrafeeAryan/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MashrafeeAryan/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/MashrafeeAryan/LeetCode/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/MashrafeeAryan/LeetCode/tree/master/0078-subsets) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MashrafeeAryan/LeetCode/tree/master/0023-merge-k-sorted-lists) |
+| [0053-maximum-subarray](https://github.com/MashrafeeAryan/LeetCode/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MashrafeeAryan/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/MashrafeeAryan/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/MashrafeeAryan/LeetCode/tree/master/0055-jump-game) |
 ## Greedy
 |  |
