@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/MashrafeeAryan/LeetCode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/MashrafeeAryan/LeetCode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/MashrafeeAryan/LeetCode/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/MashrafeeAryan/LeetCode/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MashrafeeAryan/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0134-gas-station](https://github.com/MashrafeeAryan/LeetCode/tree/master/0134-gas-station) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/MashrafeeAryan/LeetCode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/MashrafeeAryan/LeetCode/tree/master/0056-merge-intervals) |
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Linked List
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MashrafeeAryan/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/MashrafeeAryan/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
