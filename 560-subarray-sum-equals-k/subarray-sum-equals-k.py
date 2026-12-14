@@ -1,17 +1,24 @@
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
-        subarray_no = 0
-        prefix_sum = 0
-        freq_counter = {0: 1}
+        """
+        U: We are given an array and we are trying to find subarrays whose sum is k
+        k can be negative
+        If we do a sliding window with left and right pointer, what will be our condition to say we move the left pointer - 
+        - can't say curr_sum < 0 because sum can be negative
+        If we do k-curr_element, we need to knoow what wether the result is in nums but an ubarray can be of any size so we need to know whether sum of adjacent vals s result
 
-        for num in nums:
-            prefix_sum += num
-            val = prefix_sum - k
+        """
+        seen = {}
 
-            subarray_no += freq_counter.get(val, 0)
+        running_sum = 0
+        subarray = 0
+        for i in range(len(nums)):
+            running_sum += nums[i]
+            val = running_sum - k
+            if running_sum == k:
+                subarray+=1
+            if val in seen:
+                subarray+= seen[val]
+            seen[running_sum] = seen.get(running_sum, 0)+1  
 
-            freq_counter[prefix_sum] = (
-                freq_counter.get(prefix_sum, 0) + 1
-            )
-
-        return subarray_no
+        return subarray
