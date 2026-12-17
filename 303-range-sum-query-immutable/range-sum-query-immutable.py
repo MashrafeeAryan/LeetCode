@@ -23,16 +23,32 @@ class NumArray:
     - if not left <= right 
     
     """
-
+    """
+    What if?
+    We do a loop in init where we add the running sum of a nums[i] in hash map
+    with index as keys and running sum as values
+    When we run sumRange(): we can do one operation
+    subtract running sum of index left from sum of index right
+    so we dont have to do 100  million interations
+    """
     def __init__(self, nums: list[int]):
         self.nums = nums
+        self.running_sum = {}
+
+        total_sum = 0
+        for index in range(len(self.nums)):
+            total_sum +=nums[index]
+            self.running_sum[index] = total_sum
+
+
 
     def sumRange(self, left: int, right: int) -> int:
-        curr_sum = 0
-        for index in range(left,right+1): #+1 becuse we wnat to include the right
-            curr_sum += self.nums[index]
+        if left == 0:
+            return self.running_sum[right]
+        else:
+            return self.running_sum[right] - self.running_sum[left-1]
 
-        return curr_sum
+
 
 
 # Your NumArray object will be instantiated and called as such:
