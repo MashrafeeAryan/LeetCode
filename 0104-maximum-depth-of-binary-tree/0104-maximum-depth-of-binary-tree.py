@@ -4,31 +4,35 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-
-from collections import deque
 class Solution:
     def maxDepth(self, root: TreeNode | None) -> int:
         """
-    	U: We are trying to find the maximum depth of a binary tree from root to the very end
-        M: DFS and backtracking
-        P: we will have a max value. It doesnt make sense to use DFS because you will just go in and then go  up and then try another way. that wont help us count. we can probalby do breadth first search we check every level. so how many elements at firrst level how many at second
+        U:
+        Goal is to find th e max depth
+        input is the tree
+        the output the length of maximum depth
+        constrains
+        edge case no nodes: return 0.
+        P:
+        1. take left go all te way to the left and measure amx depth
+        2. we have a vairble  max dpeth
+        3.
+
+        1. we create a function depth(node)
+        2. if not node:
+            return 0
+        3. left = 1 + depth(node.left)
+        4. right = 1 + depth(node.right)
+        4. return max(left, right)
         """
 
-        if not root:
-            return 0
-
-        queue = deque([root])
-        depth = 0
-        while queue:
-            level_size = len(queue)
-
-            for _ in range(level_size):
-                node = queue.popleft()
-                if node.left:
-                    queue.append(node.left)
-                
-                if node.right:
-                    queue.append(node.right)
-            depth+=1
+        def depth(node):
+            if not node:
+                return 0
+            left = 1 + depth(node.left)
+            right = 1+  depth(node.right)
         
-        return depth
+
+            return max(left, right)
+        
+        return depth(root)
