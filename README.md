@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/MashrafeeAryan/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0134-gas-station](https://github.com/MashrafeeAryan/LeetCode/tree/master/0134-gas-station) |
 | [0162-find-peak-element](https://github.com/MashrafeeAryan/LeetCode/tree/master/0162-find-peak-element) |
+| [0200-number-of-islands](https://github.com/MashrafeeAryan/LeetCode/tree/master/0200-number-of-islands) |
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0528-random-pick-with-weight](https://github.com/MashrafeeAryan/LeetCode/tree/master/0528-random-pick-with-weight) |
 | [0560-subarray-sum-equals-k](https://github.com/MashrafeeAryan/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/MashrafeeAryan/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/MashrafeeAryan/LeetCode/tree/master/0733-flood-fill) |
 ## Breadth-First Search
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/MashrafeeAryan/LeetCode/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/MashrafeeAryan/LeetCode/tree/master/0733-flood-fill) |
 ## Dynamic Programming
@@ -232,5 +235,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/MashrafeeAryan/LeetCode/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/MashrafeeAryan/LeetCode/tree/master/0733-flood-fill) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/MashrafeeAryan/LeetCode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
