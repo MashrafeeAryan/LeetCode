@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/MashrafeeAryan/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1834-single-threaded-cpu](https://github.com/MashrafeeAryan/LeetCode/tree/master/1834-single-threaded-cpu) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MashrafeeAryan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/MashrafeeAryan/LeetCode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 ## Hash Table
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/MashrafeeAryan/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## String
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1834-single-threaded-cpu](https://github.com/MashrafeeAryan/LeetCode/tree/master/1834-single-threaded-cpu) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## Linked List
 |  |
 | ------- |
@@ -123,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## Quickselect
 |  |
 | ------- |
