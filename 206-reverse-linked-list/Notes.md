@@ -1,1 +1,1 @@
-<h2>reverse-linked-list Notes</h2><hr>[ Time taken: 14hrs 39m 57s ]
+<h2>reverse-linked-list Notes</h2><hr>[ Countdown 20m, actual time taken: 30m 19s ]
