@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MashrafeeAryan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/MashrafeeAryan/LeetCode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
+| [3894-traffic-signal-color](https://github.com/MashrafeeAryan/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0528-random-pick-with-weight](https://github.com/MashrafeeAryan/LeetCode/tree/master/0528-random-pick-with-weight) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MashrafeeAryan/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [3894-traffic-signal-color](https://github.com/MashrafeeAryan/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1094-car-pooling](https://github.com/MashrafeeAryan/LeetCode/tree/master/1094-car-pooling) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MashrafeeAryan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [3894-traffic-signal-color](https://github.com/MashrafeeAryan/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
