@@ -1,27 +1,22 @@
 class Solution:
-    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
         """
-        We can't ise dicct as keus becuase these are not immutable
-        So we can do somethng where we have groups dict
-        We loop through every word and create a index list with 26 characters
-        We take every chacter and find it's corresponding index using ord("char") - ("ä")
-        we conver the list to a tuple and add it to dict
-        
+        anagrams:
+        1. loop through them
+        2. index array lists 
+        4. convert tuple and put in a dict
+        5. if a new word has the same key or smae index list i will append it
+        6. 
         """
-        group = {}
+
+        anagrams = defaultdict(list)
 
         for word in strs:
-            char = [0] * 26
-
-            for i in word:
-                char[ord(i) - ord("a")] +=1
-                
+            key = [0] * 26
+            for char in word:
+                index = ord(char) - ord("a")
+                key[index]+=1
             
-            key = tuple(char)
-
-            if key not in group:
-                group[key] = []
-            
-            group[key].append(word)
-
-        return list(group.values())
+            anagrams[tuple(key)].append(word)
+        
+        return [word for word in anagrams.values()]
