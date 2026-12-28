@@ -1,35 +1,31 @@
 class Solution:
     def carPooling(self, trips: list[list[int]], capacity: int) -> bool:
         """
-        U: we have car with max capacity of an input capacity at any given time
-        -trips[i] = [numofpassengers, from, to]
-        - our goal is it to see is it possible to pick and drop all te pasgenrs like trips mention withou exceding the capcity
-        What is the starting  distance?
-        assuming the starting istnace is trip[0][1]
-
-        need 
-        - variable to track current no of passengers
-        dict with keys as location or kilometer and how many people to drop off theere
-        Example 2
-        number of passgers = 0
-        {5: 2}
-        {7: 3}
-        - add number of passengers+number ofpassgers.
-        - we check if < from is in trip_map:
-        if any keys are there that less than = we remove all of their passengerars
-
-        {1:2, {5}}
+        U:
+        P:
+        the dict will contain the position we start at
+        and add two passengers
+        and -= atpositon 5
+        {
+        1: 2
+        6: -2
+        3: 3
+        8:-3
+        }
+        2.lop min(kyes), max(keys)
         """
-        trips_dict = defaultdict(int)
+
+        diff_dict = defaultdict(int)
 
         for people, start, end in trips:
-            trips_dict[start] += people
-            trips_dict[end] -= people
+            diff_dict[start]+=people
+            diff_dict[end]-=people
         
-        people = 0
-        for location in sorted(trips_dict):
-            people+= trips_dict[location]
-            if people > capacity:
+        curr_capacity = 0
+        min_p = min(diff_dict.keys())
+        max_p = max(diff_dict.keys())
+        for position in range(min_p, max_p):
+            curr_capacity+=diff_dict[position]
+            if curr_capacity > capacity:
                 return False
-        
         return True
