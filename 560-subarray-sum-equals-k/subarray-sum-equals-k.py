@@ -1,24 +1,30 @@
 class Solution:
     def subarraySum(self, nums: List[int], k: int) -> int:
         """
-        We are trying to find the number of subraays whose sum equals to k
-        Do we have negative k?
-        or do we have negative values in nums?
-        and nums has to exist
-        and k can be 0
-        subarrays will store the numbers of subarrays that equals to k
+        U: 
+        input: array of int and target = k
+        output: number of widows
+        P:
+        - simple brute force would be just to create left,right pointer and
 
-        seen frequncy map that stores running sum as key and frequncy of that running sum as value
-        so we loop throuhg nums
-        """
-        subarrays = 0
+        1. seen dict
+        2. will store running_sum - k as key and the no times as value
+        3. loop thorugh nums add it curr_sum
+        4. if running_sum - k:
+        add their freq to out subarrays
+        I:
+        R:
+        E:
+
+        """ 
         seen = defaultdict(int)
         seen[0] = 1
         curr_sum = 0
+        subarrays = 0
         for idx, num in enumerate(nums):
             curr_sum+=num
             if curr_sum - k in seen:
-                subarrays+= seen[curr_sum - k]
+                subarrays += seen[curr_sum-k]
             seen[curr_sum]+=1
-        
+
         return subarrays
