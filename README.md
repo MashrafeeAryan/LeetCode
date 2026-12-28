@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/MashrafeeAryan/LeetCode/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MashrafeeAryan/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/MashrafeeAryan/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1094-car-pooling](https://github.com/MashrafeeAryan/LeetCode/tree/master/1094-car-pooling) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/MashrafeeAryan/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Randomized
 |  |
 | ------- |
