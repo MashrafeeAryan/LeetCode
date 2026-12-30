@@ -1,27 +1,17 @@
 class Solution:
     def containsNearbyDuplicate(self, nums: list[int], k: int) -> bool:
         """
-        nums - an arrya of ints
-        k = an int
-        we there are duplicates where i and j are different indices 
-        abs(i-j) <=k
-        Edge case:
-        How many duplicates we can have
-
-        First find which indices duplicates
-        store all the indices as a list where that specifc valeu appears
-
-
+        1. seen = key: element, the index as value
+        2.loop throuhg nums
+        3. 
         """
 
-        # seen
         seen = defaultdict(int)
-        # seen will have the values we have already seen and it's recent index
-
-        for idx in range(len(nums)):
-            if nums[idx] in seen:
-                index = seen[nums[idx]] # we look for that recent index
-                if abs(idx-index) <= k:
+        for idx, num in enumerate(nums):
+            if num in seen:
+                j = seen[num]
+                if abs(idx-j) <=k:
                     return True
-            seen[nums[idx]] = idx
+                seen[num] = idx
+            seen[num] = idx
         return False
