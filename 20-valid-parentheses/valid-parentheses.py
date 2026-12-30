@@ -1,35 +1,32 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         """
-        Every closing brackets must match the most recent opening bracket
-        1. We can create a dictionary where we have all the closing brackets associated with opening brackets
-        2. We can do a siple O(n) serch in dictioanry to see if this closing bracket is in the dict,
-        3. we check is it the closing bracket of the most recent opening bracket
-        4. to keep track of most recent opening bracket we use a stack
+        U: we need to return true or false for every input
 
+        P:
+        1. loop through s and add opening bracket to stack.
+        2. have a dict with closing brackets as keys and open bracksest as values
+        3. for bracket in s:
+            #check opening bracket
+            if it is we append to stack
+            if not:
+                we pop the last or most recent openingbracket from stack and match to the closing bracket usng dict 
+                continue if true or returnf alse
         """
 
-        stack = []
+        recent_brackets = []
+        brackets_dict = {")":"(", "}": "{", "]": "["}
 
-        pairs = {
-            ")" : "(",
-            "}" : "{",
-            "]" : "["
-        }
-
-        for i in s:
-            if i in "({[":
-                stack.append(i)
-            
+        for ch in s:
+            if ch in "({[":
+                recent_brackets.append(ch)
             else:
-                if not stack:
+                if not recent_brackets:
                     return False
-                
-                if stack[-1] != pairs[i]:
+                opening_bracket = recent_brackets.pop()
+                if opening_bracket != brackets_dict[ch]:
                     return False
-                
-                stack.pop()
-
-        return len(stack) == 0
-                
-            
+        if recent_brackets:
+            return False
+        else:
+            return True
