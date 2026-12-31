@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/MashrafeeAryan/LeetCode/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/MashrafeeAryan/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/MashrafeeAryan/LeetCode/tree/master/1094-car-pooling) |
 | [1834-single-threaded-cpu](https://github.com/MashrafeeAryan/LeetCode/tree/master/1834-single-threaded-cpu) |
@@ -274,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/MashrafeeAryan/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/MashrafeeAryan/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/MashrafeeAryan/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/MashrafeeAryan/LeetCode/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
 | [1202-smallest-string-with-swaps](https://github.com/MashrafeeAryan/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Dynamic Programming
 |  |
@@ -331,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/MashrafeeAryan/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0210-course-schedule-ii) |
+| [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
 | [1791-find-center-of-star-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
@@ -386,4 +390,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
