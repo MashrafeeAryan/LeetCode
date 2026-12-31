@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1094-car-pooling](https://github.com/MashrafeeAryan/LeetCode/tree/master/1094-car-pooling) |
 | [1834-single-threaded-cpu](https://github.com/MashrafeeAryan/LeetCode/tree/master/1834-single-threaded-cpu) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/MashrafeeAryan/LeetCode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Merge Sort
 |  |
 | ------- |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1319-number-of-operations-to-make-network-connected](https://github.com/MashrafeeAryan/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1791-find-center-of-star-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/MashrafeeAryan/LeetCode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Topological Sort
 |  |
 | ------- |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
+| [3650-minimum-cost-path-with-edge-reversals](https://github.com/MashrafeeAryan/LeetCode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
