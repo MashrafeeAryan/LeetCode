@@ -3,35 +3,31 @@
 #     def __init__(self, val=0, next=None):
 #         self.val = val
 #         self.next = next
-import heapq
 class Solution:
-    def mergeKLists(self, lists: List[Optional[ListNode]]) -> Optional[ListNode]:
+    def mergeKLists(self, lists: list[ListNode | None]) -> ListNode | None:
         """
-        1. We will use a for loop that stores all of the first element or first node of every linked list.
-        2. and then we will do a while
-
+        let's do one loop
+        add all thea heads of linke list in the min heap
+        if node.next:
+            min_heap.append(node.next)
+        node.next = second item we pop
         """
 
-        heap = []
-
-        for i, node in enumerate(lists):
-            if node:
-                heapq.heappush(heap, (node.val, i, node))
-
-
-        dummyNode = ListNode()
-        curr = dummyNode
-        while heap:
-
-            #Smallest value
-            val, i, node = heapq.heappop(heap)
-
-            curr.next = node
-            curr = curr.next
-
-            if node.next:
-                heapq.heappush(heap, (node.next.val, i, node.next))
-
+        min_heap = []
+        i=0
+        for head in lists:
+            if head:
+                heapq.heappush(min_heap, (head.val, i, head))
+                i+=1
         
-        return dummyNode.next
-
+        head = ListNode()
+        tail = head
+        while min_heap:
+            val,i, node = heapq.heappop(min_heap)
+            tail.next = node
+            tail = node
+            if node.next:
+                heapq.heappush(min_heap, (node.next.val, i, node.next))
+                i+=1
+        
+        return head.next
