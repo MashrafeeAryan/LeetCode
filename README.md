@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0811-subdomain-visit-count](https://github.com/MashrafeeAryan/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [0981-time-based-key-value-store](https://github.com/MashrafeeAryan/LeetCode/tree/master/0981-time-based-key-value-store) |
 | [1202-smallest-string-with-swaps](https://github.com/MashrafeeAryan/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1396-design-underground-system](https://github.com/MashrafeeAryan/LeetCode/tree/master/1396-design-underground-system) |
 | [1796-second-largest-digit-in-a-string](https://github.com/MashrafeeAryan/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2043-simple-bank-system](https://github.com/MashrafeeAryan/LeetCode/tree/master/2043-simple-bank-system) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0981-time-based-key-value-store](https://github.com/MashrafeeAryan/LeetCode/tree/master/0981-time-based-key-value-store) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MashrafeeAryan/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/MashrafeeAryan/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [1396-design-underground-system](https://github.com/MashrafeeAryan/LeetCode/tree/master/1396-design-underground-system) |
 | [1768-merge-strings-alternately](https://github.com/MashrafeeAryan/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1796-second-largest-digit-in-a-string](https://github.com/MashrafeeAryan/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/MashrafeeAryan/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0981-time-based-key-value-store](https://github.com/MashrafeeAryan/LeetCode/tree/master/0981-time-based-key-value-store) |
+| [1396-design-underground-system](https://github.com/MashrafeeAryan/LeetCode/tree/master/1396-design-underground-system) |
 | [2043-simple-bank-system](https://github.com/MashrafeeAryan/LeetCode/tree/master/2043-simple-bank-system) |
 ## String Matching
 |  |
