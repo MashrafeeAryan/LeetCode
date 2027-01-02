@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/MashrafeeAryan/LeetCode/tree/master/2433-find-the-original-array-of-prefix-xor) |
+| [3433-count-mentions-per-user](https://github.com/MashrafeeAryan/LeetCode/tree/master/3433-count-mentions-per-user) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/MashrafeeAryan/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1834-single-threaded-cpu](https://github.com/MashrafeeAryan/LeetCode/tree/master/1834-single-threaded-cpu) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [3433-count-mentions-per-user](https://github.com/MashrafeeAryan/LeetCode/tree/master/3433-count-mentions-per-user) |
 ## Linked List
 |  |
 | ------- |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0528-random-pick-with-weight](https://github.com/MashrafeeAryan/LeetCode/tree/master/0528-random-pick-with-weight) |
 | [0973-k-closest-points-to-origin](https://github.com/MashrafeeAryan/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/MashrafeeAryan/LeetCode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [3433-count-mentions-per-user](https://github.com/MashrafeeAryan/LeetCode/tree/master/3433-count-mentions-per-user) |
 | [3894-traffic-signal-color](https://github.com/MashrafeeAryan/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/MashrafeeAryan/LeetCode/tree/master/1094-car-pooling) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MashrafeeAryan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2043-simple-bank-system](https://github.com/MashrafeeAryan/LeetCode/tree/master/2043-simple-bank-system) |
+| [3433-count-mentions-per-user](https://github.com/MashrafeeAryan/LeetCode/tree/master/3433-count-mentions-per-user) |
 | [3894-traffic-signal-color](https://github.com/MashrafeeAryan/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
