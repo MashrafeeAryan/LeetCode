@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1834-single-threaded-cpu](https://github.com/MashrafeeAryan/LeetCode/tree/master/1834-single-threaded-cpu) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MashrafeeAryan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MashrafeeAryan/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/MashrafeeAryan/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/MashrafeeAryan/LeetCode/tree/master/2433-find-the-original-array-of-prefix-xor) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/MashrafeeAryan/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MashrafeeAryan/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/MashrafeeAryan/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/MashrafeeAryan/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/MashrafeeAryan/LeetCode/tree/master/2251-number-of-flowers-in-full-bloom) |
 ## String
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/MashrafeeAryan/LeetCode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/MashrafeeAryan/LeetCode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/MashrafeeAryan/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/MashrafeeAryan/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3006-find-beautiful-indices-in-the-given-array-i](https://github.com/MashrafeeAryan/LeetCode/tree/master/3006-find-beautiful-indices-in-the-given-array-i) |
 | [3894-traffic-signal-color](https://github.com/MashrafeeAryan/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Sorting
@@ -349,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/MashrafeeAryan/LeetCode/tree/master/0743-network-delay-time) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/MashrafeeAryan/LeetCode/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1791-find-center-of-star-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/1791-find-center-of-star-graph) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/MashrafeeAryan/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/MashrafeeAryan/LeetCode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Topological Sort
@@ -356,11 +360,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/MashrafeeAryan/LeetCode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/MashrafeeAryan/LeetCode/tree/master/0210-course-schedule-ii) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/MashrafeeAryan/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/MashrafeeAryan/LeetCode/tree/master/0207-course-schedule) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/MashrafeeAryan/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/MashrafeeAryan/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Design
 |  |
